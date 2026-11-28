@@ -1,0 +1,13 @@
+{
+  "name": "msgforge-apresentacao",
+  "private": true,
+  "type": "module",
+  "description": "Apresentação da Msgforge: descrição e prints do Manager, gerados a partir da aplicação rodando.",
+  "scripts": {
+    "capturar": "node scripts/capturar.mjs",
+    "atualizar": "bash scripts/atualizar.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
